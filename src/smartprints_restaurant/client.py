@@ -19,12 +19,11 @@ class SmartRestaurantClient(BaseClient):
     def __init__(
         self, 
         token: Optional[str] = None, 
-        base_url: Optional[str] = None,
         environment: str = "prod",
         version: Optional[str] = "3",
         **kwargs
     ):
-        super().__init__(token=token, base_url=base_url, environment=environment, version=version, **kwargs)
+        super().__init__(token=token, environment=environment, version=version, **kwargs)
         self.discovery = DiscoveryAPI(self)
         self.user = UserAPI(self)
         self.chat = ChatAPI(self)
