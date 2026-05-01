@@ -1,6 +1,16 @@
-from typing import List, Optional, Dict, Any
+from typing import Any
+from typing import Dict
+from typing import List
+from typing import Optional
+
 from smartprints_core.client import BaseClient
-from ..models import Category, Product, ProductOptionMinified, Option, FamilyOption, Offer
+
+from ..models import Category
+from ..models import FamilyOption
+from ..models import Offer
+from ..models import Option
+from ..models import Product
+from ..models import ProductOptionMinified
 
 class MenuAPI:
     def __init__(self, client: BaseClient):

@@ -1,6 +1,15 @@
-from typing import List, Dict, Any
+from typing import Any
+from typing import Dict
+from typing import List
+
 from smartprints_core.client import BaseClient
-from ..models import Client, Branch, BranchMinimal, Kiosk, PaymentMethod, Config
+
+from ..models import Branch
+from ..models import BranchMinimal
+from ..models import Client
+from ..models import Config
+from ..models import Kiosk
+from ..models import PaymentMethod
 
 class DiscoveryAPI:
     def __init__(self, client: BaseClient):

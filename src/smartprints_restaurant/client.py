@@ -1,10 +1,12 @@
 from typing import Optional
+
 from smartprints_core.client import BaseClient
+
+from .api.chat import ChatAPI
+from .api.discovery import DiscoveryAPI
 from .api.menu import MenuAPI
 from .api.orders import OrdersAPI
-from .api.discovery import DiscoveryAPI
 from .api.user import UserAPI
-from .api.chat import ChatAPI
 
 class SmartRestaurantClient(BaseClient):
     """Integrated client for Restaurant POS operations."""

@@ -1,7 +1,11 @@
 from datetime import datetime
-from typing import Optional, Dict, Any
+from typing import Any
+from typing import Dict
+from typing import Optional
+
 from pydantic import Field
 from smartprints_core.models import SmartprintsBaseModel
+
 from ..enums import OrderStatus
 
 class Order(SmartprintsBaseModel):

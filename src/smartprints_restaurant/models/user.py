@@ -1,5 +1,8 @@
 from datetime import datetime
-from typing import Optional, Dict, Any
+from typing import Any
+from typing import Dict
+from typing import Optional
+
 from pydantic import Field
 from smartprints_core.models import SmartprintsBaseModel
 
@@ -47,4 +50,3 @@ class Customer(SmartprintsBaseModel):
     client_id: Optional[int] = Field(None, alias="clientId")
     menu_group_id: Optional[int] = Field(None, alias="menuGroupId")
     links: Optional[Dict[str, Any]] = Field(None, alias="_links")
-    

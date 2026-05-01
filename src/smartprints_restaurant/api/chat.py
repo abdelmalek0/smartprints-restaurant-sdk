@@ -1,4 +1,5 @@
 from smartprints_core.client import BaseClient
+
 from ..models import SaveSessionRequest
 
 

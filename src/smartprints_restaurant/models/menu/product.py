@@ -1,9 +1,15 @@
-from datetime import datetime, time
-from typing import Optional, List, Dict, Any
+from datetime import datetime
+from datetime import time
+from typing import Any
+from typing import Dict
+from typing import List
+from typing import Optional
+
 from pydantic import Field
 from smartprints_core.models import SmartprintsBaseModel
-from .option import Option
+
 from .family_option import FamilyOptionProduct
+from .option import Option
 
 class Product(SmartprintsBaseModel):
     created_date: Optional[datetime] = Field(None, alias="createdDate")

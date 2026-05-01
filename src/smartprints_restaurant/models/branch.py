@@ -1,6 +1,11 @@
 from datetime import datetime
-from typing import Optional, Dict, Any, List
-from pydantic import Field, model_validator
+from typing import Any
+from typing import Dict
+from typing import List
+from typing import Optional
+
+from pydantic import Field
+from pydantic import model_validator
 from smartprints_core.models import SmartprintsBaseModel
 
 class Branch(SmartprintsBaseModel):

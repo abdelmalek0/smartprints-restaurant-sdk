@@ -1,6 +1,8 @@
 from .category import Category
-from .option import Option, ProductOptionMinified
-from .family_option import FamilyOption, FamilyOptionProduct
+from .family_option import FamilyOption
+from .family_option import FamilyOptionProduct
+from .option import Option
+from .option import ProductOptionMinified
 from .product import Product
 
 __all__ = [

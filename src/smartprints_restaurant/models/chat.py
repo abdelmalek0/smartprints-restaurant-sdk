@@ -1,4 +1,5 @@
 from typing import List
+
 from pydantic import Field
 from smartprints_core.models import SmartprintsBaseModel
 

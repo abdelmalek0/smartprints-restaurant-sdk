@@ -1,8 +1,14 @@
 from datetime import datetime
-from typing import Optional, List, Dict, Any
+from typing import Any
+from typing import Dict
+from typing import List
+from typing import Optional
+
 from pydantic import Field
 from smartprints_core.models import SmartprintsBaseModel
-from ..menu import Product, Option
+
+from ..menu import Option
+from ..menu import Product
 
 class GroupProduct(SmartprintsBaseModel):
     created_by: Optional[str] = Field(None, alias="createdBy")
