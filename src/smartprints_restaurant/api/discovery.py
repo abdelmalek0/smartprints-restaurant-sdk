@@ -42,7 +42,7 @@ class DiscoveryAPI:
         
     async def fetch_distinct_sources(self, client_id: int) -> str:
         """Returns the raw comma-separated sources string."""
-        return (await self.client.get("order/search/getDistinctSources", params={"idCLIENT": client_id})).text
+        return (await self.client.get("order/search/getDistinctSources", params={"idCLIENT": client_id}))
 
     async def fetch_branch(self, branch_id: int) -> Branch:
         return await self.client.get(f"branch/{branch_id}", response_model=Branch)
