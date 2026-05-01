@@ -5,12 +5,12 @@ from typing import Optional
 
 from smartprints_core.client import BaseClient
 
-from ..models import Category
-from ..models import FamilyOption
-from ..models import Offer
-from ..models import Option
-from ..models import Product
-from ..models import ProductOptionMinified
+from ..models.menu import Category
+from ..models.menu import FamilyOption
+from ..models.offer import Offer
+from ..models.menu import Option
+from ..models.menu import Product
+from ..models.menu import ProductOptionMinified
 
 class MenuAPI:
     def __init__(self, client: BaseClient):

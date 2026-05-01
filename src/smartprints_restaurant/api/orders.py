@@ -5,12 +5,12 @@ from typing import Optional
 
 from smartprints_core.client import BaseClient
 
-from ..models import Order
-from ..models import OrderCreateRequest
-from ..models import OrderLine
-from ..models import OrderSearchRequest
-from ..models import OrderUpdateRequest
-from ..models import Product
+from ..models.order import Order
+from ..models.order import OrderCreateRequest
+from ..models.order import OrderLine
+from ..models.order import OrderSearchRequest
+from ..models.order import OrderUpdateRequest
+from ..models.menu import Product
 
 class OrdersAPI:
     def __init__(self, client: BaseClient):

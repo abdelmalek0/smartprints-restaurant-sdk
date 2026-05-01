@@ -6,7 +6,7 @@ from typing import Optional
 from pydantic import Field
 from smartprints_core.models import SmartprintsBaseModel
 
-from ..enums import OrderStatus
+from .enums import OrderStatus
 
 class Order(SmartprintsBaseModel):
     created_date: Optional[datetime] = Field(None, alias="createdDate")

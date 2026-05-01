@@ -1,5 +1,6 @@
 from enum import Enum
 
+
 class OrderStatus(str, Enum):
     ANY = "any"
     INITIATED = "initiated"
@@ -17,9 +18,10 @@ class OrderStatus(str, Enum):
     PUNCHED = "punched"
     DISPATCHED = "dispatched"
 
+
 EXCLUDED_STATUSES = {
     OrderStatus.PLACED,
     OrderStatus.CANCELED,
     OrderStatus.ABORTED,
-    OrderStatus.INITIATED
+    OrderStatus.INITIATED,
 }

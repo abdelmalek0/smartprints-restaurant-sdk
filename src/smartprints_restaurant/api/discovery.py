@@ -4,12 +4,12 @@ from typing import List
 
 from smartprints_core.client import BaseClient
 
-from ..models import Branch
-from ..models import BranchMinimal
-from ..models import Client
-from ..models import Config
-from ..models import Kiosk
-from ..models import PaymentMethod
+from ..models.branch import Branch
+from ..models.branch import BranchMinimal
+from ..models.client import Client
+from ..models.config import Config
+from ..models.kiosk import Kiosk
+from ..models.payment import PaymentMethod
 
 class DiscoveryAPI:
     def __init__(self, client: BaseClient):

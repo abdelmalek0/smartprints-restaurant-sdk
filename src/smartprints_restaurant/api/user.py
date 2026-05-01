@@ -1,6 +1,6 @@
 from smartprints_core.client import BaseClient
 
-from ..models import Userdb
+from ..models.user import Userdb
 
 class UserAPI:
     def __init__(self, client: BaseClient):

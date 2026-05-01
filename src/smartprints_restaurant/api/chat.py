@@ -1,6 +1,6 @@
 from smartprints_core.client import BaseClient
 
-from ..models import SaveSessionRequest
+from ..models.chat import SaveSessionRequest
 
 
 class ChatAPI:

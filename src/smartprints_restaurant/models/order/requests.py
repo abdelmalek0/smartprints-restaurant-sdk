@@ -12,7 +12,7 @@ from pydantic import field_validator
 from pydantic import model_validator
 from smartprints_core.models import SmartprintsBaseModel
 
-from ..enums import OrderStatus
+from .enums import OrderStatus
 
 class OrderSearchRequest(SmartprintsBaseModel):
     start: str = Field(description="Start date in HTTP-date string format (e.g., 'Wed, 01 May 2026 00:00:00 GMT')")
