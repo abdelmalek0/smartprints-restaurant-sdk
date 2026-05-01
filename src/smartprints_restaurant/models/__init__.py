@@ -1,6 +1,6 @@
 from .enums import OrderStatus, EXCLUDED_STATUSES
 from .menu import Category, Product, ProductOptionMinified, Option, FamilyOption
-from .order import Order, OrderLine
+from .order import Order, OrderLine, OrderSearchRequest, OrderUpdateRequest, OrderCreateRequest
 from .client import Client
 from .branch import Branch, BranchMinimal
 from .kiosk import Kiosk
@@ -8,6 +8,7 @@ from .config import Config
 from .user import Userdb
 from .payment import PaymentMethod
 from .offer import Offer, OfferGroup, OfferProduct, Group, GroupProduct
+from .chat import HumanMessage, AIMessage, ConversationInstance, SaveSessionRequest
 
 __all__ = [
     "OrderStatus",
@@ -19,6 +20,9 @@ __all__ = [
     "FamilyOption",
     "Order",
     "OrderLine",
+    "OrderSearchRequest",
+    "OrderUpdateRequest",
+    "OrderCreateRequest",
     "Client",
     "Branch",
     "BranchMinimal",
@@ -31,4 +35,8 @@ __all__ = [
     "OfferProduct",
     "Group",
     "GroupProduct",
+    "HumanMessage",
+    "AIMessage",
+    "ConversationInstance",
+    "SaveSessionRequest",
 ]

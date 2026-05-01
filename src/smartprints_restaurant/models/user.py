@@ -1,3 +1,4 @@
+from datetime import datetime
 from typing import Optional, Dict, Any
 from pydantic import Field
 from smartprints_core.models import SmartprintsBaseModel
@@ -21,3 +22,29 @@ class Userdb(SmartprintsBaseModel):
     kiosk_id: Optional[int] = Field(None, alias="kioskId")
     kiosk_type: Optional[str] = Field(None, alias="kioskType")
     links: Optional[Dict[str, Any]] = Field(None, alias="_links")
+
+class Customer(SmartprintsBaseModel):
+    created_date: Optional[datetime] = Field(None, alias="createdDate")
+    modified_date: Optional[datetime] = Field(None, alias="modifiedDate")
+    created_by: Optional[str] = Field(None, alias="createdBy")
+    modified_by: Optional[str] = Field(None, alias="modifiedBy")
+    id: Optional[int] = Field(None, alias="idCUSTOMER")
+    tracking_id: Optional[str] = Field(None, alias="trackingId")
+    firebase_token: Optional[str] = Field(None, alias="firebaseToken")
+    description: Optional[str] = None
+    phone: Optional[str] = None
+    payfort_token: Optional[str] = Field(None, alias="payfortToken")
+    status: Optional[str] = None
+    name: Optional[str] = None
+    type: Optional[str] = None
+    contact: Optional[str] = None
+    email: Optional[str] = None
+    address: Optional[str] = None
+    location: Optional[str] = None
+    vat: Optional[float] = None
+    notes: Optional[str] = None
+    old_id: Optional[int] = Field(None, alias="oldId")
+    client_id: Optional[int] = Field(None, alias="clientId")
+    menu_group_id: Optional[int] = Field(None, alias="menuGroupId")
+    links: Optional[Dict[str, Any]] = Field(None, alias="_links")
+    

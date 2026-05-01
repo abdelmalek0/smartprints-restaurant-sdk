@@ -17,3 +17,12 @@ class PaymentMethod(SmartprintsBaseModel):
     client_name: Optional[str] = Field(None, alias="clientName")
     client_name_ar: Optional[str] = Field(None, alias="clientName_ar")
     links: Optional[Dict[str, Any]] = Field(None, alias="_links")
+
+class Payment(SmartprintsBaseModel):
+    amount: Optional[float] = None
+    expiry_date: Optional[str] = Field(None, alias="expiryDate")
+    id: Optional[int] = Field(None, alias="idPAYMENT")
+    payment_method: Optional[PaymentMethod] = Field(None, alias="paymentMethod")
+    payment_method_name: Optional[str] = Field(None, alias="paymentMethodName")
+    ref: Optional[str] = None
+    links: Optional[Dict[str, Any]] = Field(None, alias="_links")
