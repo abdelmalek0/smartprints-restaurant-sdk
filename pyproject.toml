@@ -1,7 +1,7 @@
 [project]
 name = "smartprints-restaurant-sdk"
 version = "0.1.0"
-description = "Add your description here"
+description = "The Python SDK for integrating with SmartPrints Restaurant services"
 readme = "README.md"
 authors = [
     { name = "abdelmalek0", email = "djamaa.abdelmalek98@gmail.com" }
